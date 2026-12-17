@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 148" width="860" height="148" role="img" aria-label="Tools and Stack with logos">
+  <defs>
+    <style>
+      @keyframes softFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-2px); }
+      }
+      .b1 { animation: softFloat 5.5s ease-in-out infinite; }
+      .b2 { animation: softFloat 6.2s ease-in-out 0.8s infinite; }
+      .b3 { animation: softFloat 5.9s ease-in-out 1.4s infinite; }
+    </style>
+  </defs>
+
+  <g class="b1">
+    <rect x="0.75" y="2" width="276" height="144" rx="11" fill="#141413" stroke="#2c2b27" stroke-width="1.3"/>
+    <text x="15" y="24" fill="#dff56b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="0.8">CODE &amp; WEB</text>
+    
+    <g transform="translate(14, 38)">
+      <rect x="0" y="0" width="56.0" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13"><polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="#3949ab"/><path d="M15.4 9.7a4.3 4.3 0 1 0 0 4.6l-1.9-1.1a2.1 2.1 0 1 1 0-2.4z" fill="#fff"/></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">C</text>
+    </g>
+    <g transform="translate(76, 38)">
+      <rect x="0" y="0" width="102.0" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13"><path d="M4 3h16l-1.5 16.2L12 21l-6.5-1.8z" fill="#e34f26"/><path d="M12 4.5v15l5.2-1.4L18.4 4.5z" fill="#264de4"/><path d="M8 8h8l-.3 2.2H10.2l.2 2h5.1l-.4 4.1L12 17.2l-3.1-.9-.2-2h2l.1.9 1.2.3 1.2-.3.2-1.6H8.4z" fill="#fff"/></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">HTML &amp; CSS</text>
+    </g>
+    <g transform="translate(184.0, 38)">
+      <rect x="0" y="0" width="68.0" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13" fill="none"><circle cx="12" cy="12" r="2.1" fill="#61dafb"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" stroke="#61dafb" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)" stroke="#61dafb" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)" stroke="#61dafb" stroke-width="1.5"/></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">React</text>
+    </g>
+    <g transform="translate(14, 68)">
+      <rect x="0" y="0" width="102.0" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13"><rect x="2" y="2" width="20" height="20" rx="3.5" fill="#3178c6"/><text x="12" y="16.5" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="10.5" fill="#fff">TS</text></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">TypeScript</text>
+    </g>
+    <g transform="translate(122.0, 68)">
+      <rect x="0" y="0" width="115.6" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13"><path d="M21.6 11.2l-8.8-8.8a1.2 1.2 0 0 0-1.7 0L9.2 4.3l2.3 2.3a1.4 1.4 0 0 1 1.8 1.8l2.2 2.2a1.4 1.4 0 1 1-.8.8L12.6 9.3v5.6a1.4 1.4 0 1 1-1.2 0V9.1a1.4 1.4 0 0 1-.8-1.9L8.4 5 2.4 11a1.2 1.2 0 0 0 0 1.7l8.8 8.8a1.2 1.2 0 0 0 1.7 0l8.7-8.7a1.2 1.2 0 0 0 0-1.6z" fill="#f05032"/></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">Git &amp; GitHub</text>
+    </g>
+    <g transform="translate(14, 98)">
+      <rect x="0" y="0" width="74.8" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13"><polygon points="12,4 22,20 2,20" fill="#f8f7f4"/></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">Vercel</text>
+    </g>
+  </g>
+
+  <g class="b2">
+    <rect x="292" y="2" width="276" height="144" rx="11" fill="#141413" stroke="#2c2b27" stroke-width="1.3"/>
+    <text x="307" y="24" fill="#d9cdfc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="0.8">AI &amp; SYSTEMS</text>
+    
+    <g transform="translate(296, 38)">
+      <rect x="0" y="0" width="74.8" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13" fill="none"><path d="M8.5 3.5c-1.2 0-1.8 1.5-1.5 3.5.1.8-.8 1.5-.8 3.2v4.3c0 3 2.4 5.5 5.8 5.5s5.8-2.5 5.8-5.5v-4.3c0-1.7-.9-2.4-.8-3.2.3-2-.3-3.5-1.5-3.5-.9 0-1.7 1.1-2 2.4h-3c-.3-1.3-1.1-2.4-2-2.4z" fill="#f8f7f4"/><circle cx="10" cy="11.5" r="1.1" fill="#141413"/><circle cx="14" cy="11.5" r="1.1" fill="#141413"/><path d="M11 14.2c.6.5 1.4.5 2 0" stroke="#141413" stroke-width="1.3" stroke-linecap="round"/></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">Ollama</text>
+    </g>
+    <g transform="translate(376.8, 38)">
+      <rect x="0" y="0" width="102.0" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13"><path d="M12 2c.7 5.2 4.8 9.3 10 10-5.2.7-9.3 4.8-10 10-.7-5.2-4.8-9.3-10-10 5.2-.7 9.3-4.8 10-10z" fill="#9bbcf8"/></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">Gemini API</text>
+    </g>
+    <g transform="translate(296, 68)">
+      <rect x="0" y="0" width="74.8" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13"><circle cx="12" cy="12" r="9.5" fill="#e95420"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="5.6" r="1.4" fill="#fff"/><circle cx="6.5" cy="15.2" r="1.4" fill="#fff"/><circle cx="17.5" cy="15.2" r="1.4" fill="#fff"/></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">Ubuntu</text>
+    </g>
+    <g transform="translate(376.8, 68)">
+      <rect x="0" y="0" width="102.0" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13"><circle cx="12" cy="12" r="10" fill="#51a2da"/><path d="M14.3 7.4a2.3 2.3 0 0 0-2.3 2.3v2.3h2.1a1.1 1.1 0 0 1 0 2.2H12v2.4a2.3 2.3 0 0 1-4.6 0v-.5h2v.5a.3.3 0 0 0 .6 0V9.7a4.3 4.3 0 0 1 8.6 0v.4h-2v-.4a2.3 2.3 0 0 0-2.3-2.3z" fill="#fff"/></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">Fedora KDE</text>
+    </g>
+    <g transform="translate(296, 98)">
+      <rect x="0" y="0" width="102.0" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13"><path d="M4 4h9a7 7 0 0 1 7 7v9h-9a7 7 0 0 1-7-7z" fill="#87cf3e"/><path d="M8.5 8v6.5a2 2 0 0 0 2 2H12v-5a1.5 1.5 0 0 1 3 0v5h1.5v-5a3 3 0 0 0-5-2.2V8z" fill="#fff"/></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">Linux Mint</text>
+    </g>
+  </g>
+
+  <g class="b3">
+    <rect x="583.25" y="2" width="276" height="144" rx="11" fill="#141413" stroke="#2c2b27" stroke-width="1.3"/>
+    <text x="598" y="24" fill="#e6a83a" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="0.8">CREATIVE STUDIO</text>
+    
+    <g transform="translate(578, 38)">
+      <rect x="0" y="0" width="95.2" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13"><rect x="2" y="2" width="20" height="20" rx="4" fill="#001e36" stroke="#31a8ff" stroke-width="1.5"/><text x="12" y="16" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="10.5" fill="#31a8ff">Ps</text></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">Photoshop</text>
+    </g>
+    <g transform="translate(679.2, 38)">
+      <rect x="0" y="0" width="95.2" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13"><rect x="2" y="2" width="20" height="20" rx="4" fill="#001e36" stroke="#31a8ff" stroke-width="1.5"/><text x="12" y="16" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="10.5" fill="#31a8ff">Lr</text></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">Lightroom</text>
+    </g>
+    <g transform="translate(578, 68)">
+      <rect x="0" y="0" width="68.0" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13"><circle cx="12" cy="12" r="10" fill="#00c4cc"/><text x="12" y="16" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="12" fill="#fff">C</text></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">Canva</text>
+    </g>
+    <g transform="translate(652.0, 68)">
+      <rect x="0" y="0" width="74.8" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13" fill="none"><path d="M5 7l7 5-7 5V7zM19 7l-7 5 7 5V7z" stroke="#f8f7f4" stroke-width="1.9" stroke-linejoin="round"/><line x1="4" y1="12" x2="20" y2="12" stroke="#dff56b" stroke-width="1.5"/></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">CapCut</text>
+    </g>
+    <g transform="translate(578, 98)">
+      <rect x="0" y="0" width="108.8" height="24" rx="6" fill="#1e1e1c" stroke="#2f2e2a"/>
+      <g transform="translate(7, 5)"><svg viewBox="0 0 24 24" width="13" height="13" fill="none"><rect x="3" y="6" width="18" height="13" rx="3" stroke="#e6a83a" stroke-width="1.8"/><path d="M8.5 6l1.2-2h4.6l1.2 2" stroke="#e6a83a" stroke-width="1.6"/><circle cx="12" cy="12.5" r="3.2" stroke="#e6a83a" stroke-width="1.8"/></svg></g>
+      <text x="25" y="15.5" fill="#e6e3db" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500">Photography</text>
+    </g>
+  </g>
+</svg>

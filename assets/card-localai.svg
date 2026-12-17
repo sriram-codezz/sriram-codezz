@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 268" width="422" height="268" role="img" aria-label="Local AI &amp; Voice Partner">
+  <defs>
+    <radialGradient id="topGlow-localai" cx="85%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#d9cdfc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#d9cdfc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine-localai" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip-localai">
+      <rect x="1" y="1" width="420" height="266" rx="13"/>
+    </clipPath>
+    <style>
+      @keyframes shineMove-localai {
+        0%, 60% { transform: translateX(-220px); opacity: 0; }
+        74% { opacity: 1; }
+        100% { transform: translateX(520px); opacity: 0; }
+      }
+      @keyframes blink-localai {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.25; }
+      }
+      .sweep-localai { animation: shineMove-localai 6.2s ease-in-out infinite; }
+      .st-localai { animation: blink-localai 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip-localai)">
+    <rect x="0" y="0" width="422" height="268" fill="#141413"/>
+    <rect x="0" y="0" width="422" height="114" fill="#181816"/>
+    <rect x="0" y="0" width="422" height="114" fill="url(#topGlow-localai)"/>
+    <line x1="0" y1="114" x2="422" y2="114" stroke="#2c2b27" stroke-width="1"/>
+
+    <!-- Shine sweep on top art band -->
+    <polygon points="0,0 110,0 50,114 -60,114" fill="url(#shine-localai)" class="sweep-localai"/>
+
+    <!-- Kicker pill -->
+    <rect x="18" y="16" width="152" height="22" rx="11" fill="#d9cdfc" fill-opacity="0.14" stroke="#d9cdfc" stroke-opacity="0.38"/>
+    <text x="94" y="30.5" text-anchor="middle" fill="#d9cdfc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600">LOCAL AI &amp; WIP SYSTEMS</text>
+
+    <!-- Mini terminal bar -->
+    <rect x="18" y="64" width="386" height="34" rx="8" fill="#0d1117" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="30" y="84.5" fill="#c9d1d9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">$ ollama run llama3.2:3b --local</text>
+    <text x="392" y="84.5" text-anchor="end" fill="#d9cdfc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" class="st-localai">Zero Cloud</text>
+
+    <!-- Card Body -->
+    <text x="18" y="142" fill="#f8f7f4" font-family="Georgia, 'Times New Roman', serif" font-size="23">Local AI &amp; Voice Partner</text>
+    <text x="18" y="164" fill="#a9a69d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Quantized open-weight Llama inference on RTX 4050</text>
+    <text x="18" y="181" fill="#a9a69d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">and CPU-only rigs, plus a real-time voice partner WIP.</text>
+
+    <rect x="18" y="196" width="55.0" height="21" rx="5" fill="#1f1f1d" stroke="#2e2d29"/><text x="45.5" y="210" text-anchor="middle" fill="#d6d3cb" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Ollama</text><rect x="79.0" y="196" width="74.5" height="21" rx="5" fill="#1f1f1d" stroke="#2e2d29"/><text x="116.2" y="210" text-anchor="middle" fill="#d6d3cb" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Llama 3.2</text><rect x="159.5" y="196" width="74.5" height="21" rx="5" fill="#1f1f1d" stroke="#2e2d29"/><text x="196.8" y="210" text-anchor="middle" fill="#d6d3cb" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Voice WIP</text><rect x="240.0" y="196" width="74.5" height="21" rx="5" fill="#1f1f1d" stroke="#2e2d29"/><text x="277.2" y="210" text-anchor="middle" fill="#d6d3cb" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Linux KDE</text>
+
+    <!-- CTAs -->
+    <rect x="18" y="230" width="92" height="25" rx="12.5" fill="#f8f7f4"/>
+    <text x="64" y="246.5" text-anchor="middle" fill="#141413" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Portfolio ↗</text>
+    <rect x="118" y="230" width="76" height="25" rx="12.5" fill="none" stroke="#35342f"/>
+    <text x="156" y="246.5" text-anchor="middle" fill="#f8f7f4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Notes ↗</text>
+  </g>
+  <rect x="0.75" y="0.75" width="420.5" height="266.5" rx="13" fill="none" stroke="#2c2b27" stroke-width="1.5"/>
+</svg>
