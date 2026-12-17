@@ -14,9 +14,9 @@
 ### 01 · About & Philosophy
 
 <p align="center">
-  <img src="./assets/about-code.svg" alt="shree.profile.ts" width="63%" />
+  <img src="./assets/about-code.svg" alt="shree.profile.ts" width="67%" />
   &nbsp;
-  <a href="https://shree-codezz.vercel.app/#projects"><img src="./assets/about-photo.svg" alt="Visual Work Shot #07 by Shree" width="35%" /></a>
+  <a href="https://shree-codezz.vercel.app/#projects"><img src="./assets/about-photo.svg" alt="Visual Work Shot #07 by Shree" width="30%" /></a>
 </p>
 
 ### 02 · Featured Builds
