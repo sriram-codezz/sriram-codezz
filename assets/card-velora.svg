@@ -1,62 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 268" width="422" height="268" role="img" aria-label="Velora — Cloud IDE for Students">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="Velora — AI-Powered Cloud IDE">
   <defs>
-    <radialGradient id="topGlow-velora" cx="85%" cy="18%" r="58%">
-      <stop offset="0%" stop-color="#dff56b" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#dff56b" stop-opacity="0"/>
+    
+    <linearGradient id="copperBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d4bc" stop-opacity="0.72"/>
+      <stop offset="35%" stop-color="#c98c65" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#8b5539" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e3b290" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="copperText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f4d7c1"/>
+      <stop offset="50%" stop-color="#d99b72"/>
+      <stop offset="100%" stop-color="#efbda0"/>
+    </linearGradient>
+    <pattern id="tileGrid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#d9b198" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <pattern id="hexMesh" width="28" height="24.25" patternUnits="userSpaceOnUse">
+      <path d="M14 0 L28 7 L28 17.25 L14 24.25 L0 17.25 L0 7 Z" fill="none" stroke="#8ce3d4" stroke-opacity="0.08" stroke-width="0.9"/>
+    </pattern>
+
+    <radialGradient id="gVelora" cx="78%" cy="22%" r="54%">
+      <stop offset="0%" stop-color="#8ce3d4" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#8ce3d4" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="shine-velora" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="shineV" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="50%" stop-color="#8ce3d4" stop-opacity="0.09"/>
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="cardClip-velora">
-      <rect x="1" y="1" width="420" height="266" rx="13"/>
-    </clipPath>
+    <clipPath id="clipVelora"><rect x="1" y="1" width="858" height="218" rx="14"/></clipPath>
     <style>
-      @keyframes shineMove-velora {
-        0%, 60% { transform: translateX(-220px); opacity: 0; }
-        74% { opacity: 1; }
-        100% { transform: translateX(520px); opacity: 0; }
-      }
-      @keyframes blink-velora {
-        0%, 49% { opacity: 1; }
-        50%, 100% { opacity: 0.25; }
-      }
-      .sweep-velora { animation: shineMove-velora 6.2s ease-in-out infinite; }
-      .st-velora { animation: blink-velora 2.4s ease-in-out infinite; }
+      @keyframes sweepV { 0%, 62% { transform: translateX(-280px); opacity: 0; } 75% { opacity: 1; } 100% { transform: translateX(940px); opacity: 0; } }
+      @keyframes blinkV { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.28; } }
+      .swV { animation: sweepV 6.5s ease-in-out infinite; }
+      .blV { animation: blinkV 2.2s ease-in-out infinite; }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClip-velora)">
-    <rect x="0" y="0" width="422" height="268" fill="#141413"/>
-    <rect x="0" y="0" width="422" height="114" fill="#181816"/>
-    <rect x="0" y="0" width="422" height="114" fill="url(#topGlow-velora)"/>
-    <line x1="0" y1="114" x2="422" y2="114" stroke="#2c2b27" stroke-width="1"/>
+  <g clip-path="url(#clipVelora)">
+    <rect x="0" y="0" width="860" height="220" fill="#121317"/>
+    <rect x="0" y="0" width="490" height="220" fill="url(#tileGrid)" opacity="0.6"/>
+    <rect x="490" y="0" width="370" height="220" fill="url(#hexMesh)"/>
+    <rect x="0" y="0" width="860" height="220" fill="url(#gVelora)"/>
+    <polygon points="0,0 130,0 60,220 -70,220" fill="url(#shineV)" class="swV"/>
 
-    <!-- Shine sweep on top art band -->
-    <polygon points="0,0 110,0 50,114 -60,114" fill="url(#shine-velora)" class="sweep-velora"/>
+    <!-- Left Content -->
+    <rect x="24" y="20" width="166" height="22" rx="11" fill="#8ce3d4" fill-opacity="0.14" stroke="#8ce3d4" stroke-opacity="0.45"/>
+    <text x="107" y="34.5" text-anchor="middle" fill="#8ce3d4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600">01 · FLAGSHIP CLOUD IDE</text>
 
-    <!-- Kicker pill -->
-    <rect x="18" y="16" width="152" height="22" rx="11" fill="#dff56b" fill-opacity="0.14" stroke="#dff56b" stroke-opacity="0.38"/>
-    <text x="94" y="30.5" text-anchor="middle" fill="#dff56b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600">FEATURED · CLOUD IDE</text>
+    <text x="24" y="76" fill="#f5f1ee" font-family="Georgia, 'Times New Roman', serif" font-size="27">Velora — Run Any Language, Anywhere</text>
+    <text x="24" y="101" fill="#b4aba6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">AI-powered online IDE &amp; compiler for 28 languages inside warm Vercel Sandboxes</text>
+    <text x="24" y="119" fill="#b4aba6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">with interactive PTY terminal, live HTML preview, 10 animated themes &amp; Touch EFX.</text>
 
-    <!-- Mini terminal bar -->
-    <rect x="18" y="64" width="386" height="34" rx="8" fill="#0d1117" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.1"/>
-    <text x="30" y="84.5" fill="#c9d1d9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">$ velora run --sandbox=vercel --langs=27</text>
-    <text x="392" y="84.5" text-anchor="end" fill="#dff56b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" class="st-velora">Gemini AI ✓</text>
-
-    <!-- Card Body -->
-    <text x="18" y="142" fill="#f8f7f4" font-family="Georgia, 'Times New Roman', serif" font-size="23">Velora — Cloud IDE for Students</text>
-    <text x="18" y="164" fill="#a9a69d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Runs 27 languages in isolated sandboxes with live</text>
-    <text x="18" y="181" fill="#a9a69d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">terminal, HTML/CSS/JS preview, 10 themes &amp; Gemini AI.</text>
-
-    <rect x="18" y="196" width="48.5" height="21" rx="5" fill="#1f1f1d" stroke="#2e2d29"/><text x="42.2" y="210" text-anchor="middle" fill="#d6d3cb" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">React</text><rect x="72.5" y="196" width="81.0" height="21" rx="5" fill="#1f1f1d" stroke="#2e2d29"/><text x="113.0" y="210" text-anchor="middle" fill="#d6d3cb" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">TypeScript</text><rect x="159.5" y="196" width="107.0" height="21" rx="5" fill="#1f1f1d" stroke="#2e2d29"/><text x="213.0" y="210" text-anchor="middle" fill="#d6d3cb" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Vercel Sandbox</text><rect x="272.5" y="196" width="81.0" height="21" rx="5" fill="#1f1f1d" stroke="#2e2d29"/><text x="313.0" y="210" text-anchor="middle" fill="#d6d3cb" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Gemini API</text>
+    <rect x="24.0" y="146" width="50.0" height="21" rx="5.5" fill="#191b22" stroke="#2f2c30"/><text x="49.0" y="160" text-anchor="middle" fill="#ded7d2" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">React</text><rect x="80.0" y="146" width="82.0" height="21" rx="5.5" fill="#191b22" stroke="#2f2c30"/><text x="121.0" y="160" text-anchor="middle" fill="#ded7d2" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">TypeScript</text><rect x="168.0" y="146" width="56.4" height="21" rx="5.5" fill="#191b22" stroke="#2f2c30"/><text x="196.2" y="160" text-anchor="middle" fill="#ded7d2" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Monaco</text><rect x="230.4" y="146" width="107.6" height="21" rx="5.5" fill="#191b22" stroke="#2f2c30"/><text x="284.2" y="160" text-anchor="middle" fill="#ded7d2" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Vercel Sandbox</text><rect x="344.0" y="146" width="82.0" height="21" rx="5.5" fill="#191b22" stroke="#2f2c30"/><text x="385.0" y="160" text-anchor="middle" fill="#ded7d2" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Gemini 2.5</text>
 
     <!-- CTAs -->
-    <rect x="18" y="230" width="92" height="25" rx="12.5" fill="#f8f7f4"/>
-    <text x="64" y="246.5" text-anchor="middle" fill="#141413" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Live Demo ↗</text>
-    <rect x="118" y="230" width="76" height="25" rx="12.5" fill="none" stroke="#35342f"/>
-    <text x="156" y="246.5" text-anchor="middle" fill="#f8f7f4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Source ↗</text>
+    <rect x="24" y="180" width="102" height="26" rx="13" fill="#f2cfb6"/>
+    <text x="75" y="197" text-anchor="middle" fill="#121317" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700">Live App ↗</text>
+    <rect x="134" y="180" width="86" height="26" rx="13" fill="none" stroke="#3c3739"/>
+    <text x="177" y="197" text-anchor="middle" fill="#f5f1ee" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Source ↗</text>
+
+    <!-- Right Mini IDE Terminal Preview -->
+    <rect x="510" y="22" width="326" height="176" rx="11" fill="#0c0d11" stroke="#2d2b30" stroke-width="1.2"/>
+    <circle cx="527" cy="38" r="3.8" fill="#d99b72"/>
+    <circle cx="540" cy="38" r="3.8" fill="#e6cfc3" fill-opacity="0.65"/>
+    <circle cx="553" cy="38" r="3.8" fill="#8ce3d4"/>
+    <text x="822" y="41.5" text-anchor="end" fill="#7c7572" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">main.c · Sandbox</text>
+    <line x1="510" y1="52" x2="836" y2="52" stroke="#202127" stroke-width="1"/>
+
+    <text x="524" y="74" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5"><tspan fill="#c792ea">#include</tspan><tspan fill="#d99b72"> &lt;stdio.h&gt;</tspan></text>
+    <text x="524" y="92" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5"><tspan fill="#8ce3d4">int</tspan><tspan fill="#f5f1ee"> main() &#123;</tspan></text>
+    <text x="538" y="110" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5"><tspan fill="#e6cfc3">printf</tspan><tspan fill="#f5f1ee">(</tspan><tspan fill="#d99b72">"28 languages ready\n"</tspan><tspan fill="#f5f1ee">);</tspan></text>
+    <text x="524" y="128" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#f5f1ee">&#125;</text>
+
+    <rect x="522" y="144" width="302" height="42" rx="7" fill="#15171d" stroke="#292c34"/>
+    <text x="533" y="161" fill="#a49b96" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">$ velora run --pty --sandbox=vercel</text>
+    <text x="533" y="177" fill="#8ce3d4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" class="blV">✓ Compiled in 140ms · Gemini Copilot ready</text>
   </g>
-  <rect x="0.75" y="0.75" width="420.5" height="266.5" rx="13" fill="none" stroke="#2c2b27" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="858.5" height="218.5" rx="14" fill="none" stroke="url(#copperBorder)" stroke-width="1.5"/>
 </svg>

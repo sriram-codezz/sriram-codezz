@@ -1,35 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 155" width="360" height="155" role="img" aria-label="Focus Mix Systems and Web">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" width="360" height="160" role="img" aria-label="Focus Mix">
   <defs>
-    <clipPath id="barClip"><rect x="18" y="48" width="324" height="10" rx="5"/></clipPath>
-    <style>
-      @keyframes growBar {
-        from { transform: scaleX(0); }
-        to { transform: scaleX(1); }
-      }
-      .bars { transform-origin: 18px 53px; animation: growBar 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
-    </style>
-  </defs>
-  <rect x="0.75" y="0.75" width="358.5" height="153.5" rx="11" fill="#141413" stroke="#2c2b27" stroke-width="1.5"/>
-  <text x="18" y="27" fill="#9b9991" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">Focus Mix</text>
-  <text x="342" y="27" text-anchor="end" fill="#e6a83a" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">Systems &amp; Web</text>
+    
+    <linearGradient id="copperBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d4bc" stop-opacity="0.72"/>
+      <stop offset="35%" stop-color="#c98c65" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#8b5539" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e3b290" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="copperText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f4d7c1"/>
+      <stop offset="50%" stop-color="#d99b72"/>
+      <stop offset="100%" stop-color="#efbda0"/>
+    </linearGradient>
+    <pattern id="tileGrid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#d9b198" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <pattern id="hexMesh" width="28" height="24.25" patternUnits="userSpaceOnUse">
+      <path d="M14 0 L28 7 L28 17.25 L14 24.25 L0 17.25 L0 7 Z" fill="none" stroke="#8ce3d4" stroke-opacity="0.08" stroke-width="0.9"/>
+    </pattern>
 
-  <rect x="18" y="48" width="324" height="10" rx="5" fill="#21211e"/>
-  <g clip-path="url(#barClip)" class="bars">
-    <rect x="18" y="48" width="116" height="10" fill="#e6a83a"/>
-    <rect x="136" y="48" width="90" height="10" fill="#dff56b"/>
-    <rect x="228" y="48" width="64" height="10" fill="#d9cdfc"/>
-    <rect x="294" y="48" width="48" height="10" fill="#6e6c65"/>
+    <clipPath id="barClip"><rect x="18" y="50" width="324" height="10" rx="5"/></clipPath>
+  </defs>
+  <rect x="0.75" y="0.75" width="358.5" height="158.5" rx="12" fill="#121317" stroke="url(#copperBorder)" stroke-width="1.3"/>
+  <text x="18" y="28" fill="#a49b96" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8">Build Mix</text>
+  <text x="342" y="28" text-anchor="end" fill="#d99b72" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="600">Web · AI · Systems</text>
+
+  <rect x="18" y="50" width="324" height="10" rx="5" fill="#1e2027"/>
+  <g clip-path="url(#barClip)">
+    <rect x="18" y="50" width="122" height="10" fill="#8ce3d4"/>
+    <rect x="142" y="50" width="96" height="10" fill="#d99b72"/>
+    <rect x="240" y="50" width="58" height="10" fill="#e6cfc3"/>
+    <rect x="300" y="50" width="42" height="10" fill="#736b67"/>
   </g>
 
-  <circle cx="23" cy="92" r="4" fill="#e6a83a"/>
-  <text x="34" y="96" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">HTML / CSS</text>
+  <circle cx="23" cy="95" r="4" fill="#8ce3d4"/>
+  <text x="34" y="99" fill="#ddd6d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3">TypeScript / JS</text>
 
-  <circle cx="194" cy="92" r="4" fill="#dff56b"/>
-  <text x="205" y="96" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">TypeScript / JS</text>
+  <circle cx="192" cy="95" r="4" fill="#d99b72"/>
+  <text x="203" y="99" fill="#ddd6d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3">Python / ONNX AI</text>
 
-  <circle cx="23" cy="120" r="4" fill="#d9cdfc"/>
-  <text x="34" y="124" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">C / Systems</text>
+  <circle cx="23" cy="124" r="4" fill="#e6cfc3"/>
+  <text x="34" y="128" fill="#ddd6d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3">C / Vulkan</text>
 
-  <circle cx="194" cy="120" r="4" fill="#6e6c65"/>
-  <text x="205" y="124" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Local AI / Shell</text>
+  <circle cx="192" cy="124" r="4" fill="#736b67"/>
+  <text x="203" y="128" fill="#ddd6d1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3">HTML / CSS / UI</text>
 </svg>

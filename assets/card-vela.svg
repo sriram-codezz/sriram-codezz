@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 276" width="422" height="276" role="img" aria-label="Vela — Offline English + Tanglish Voice Assistant">
+  <defs>
+    
+    <linearGradient id="copperBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d4bc" stop-opacity="0.72"/>
+      <stop offset="35%" stop-color="#c98c65" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#8b5539" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e3b290" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="copperText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f4d7c1"/>
+      <stop offset="50%" stop-color="#d99b72"/>
+      <stop offset="100%" stop-color="#efbda0"/>
+    </linearGradient>
+    <pattern id="tileGrid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#d9b198" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <pattern id="hexMesh" width="28" height="24.25" patternUnits="userSpaceOnUse">
+      <path d="M14 0 L28 7 L28 17.25 L14 24.25 L0 17.25 L0 7 Z" fill="none" stroke="#8ce3d4" stroke-opacity="0.08" stroke-width="0.9"/>
+    </pattern>
+
+    <radialGradient id="gVela" cx="80%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#d99b72" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#d99b72" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbGrad" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#f5f1ee"/>
+      <stop offset="55%" stop-color="#8ce3d4"/>
+      <stop offset="100%" stop-color="#191b22"/>
+    </radialGradient>
+    <clipPath id="clipVela"><rect x="1" y="1" width="420" height="274" rx="14"/></clipPath>
+    <style>
+      @keyframes orbPulse { 0%, 100% { transform: scale(1); opacity: 0.92; } 50% { transform: scale(1.09); opacity: 1; } }
+      @keyframes ringExpand { 0% { r: 21; opacity: 0.65; } 100% { r: 34; opacity: 0; } }
+      .orb { transform-box: fill-box; transform-origin: center; animation: orbPulse 3.4s ease-in-out infinite; }
+      .ring { animation: ringExpand 3.4s ease-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clipVela)">
+    <rect x="0" y="0" width="422" height="276" fill="#121317"/>
+    <rect x="0" y="0" width="422" height="118" fill="#16171d"/>
+    <rect x="0" y="0" width="422" height="118" fill="url(#hexMesh)"/>
+    <rect x="0" y="0" width="422" height="118" fill="url(#gVela)"/>
+    <line x1="0" y1="118" x2="422" y2="118" stroke="#292629" stroke-width="1"/>
+
+    <!-- Kicker -->
+    <rect x="18" y="16" width="168" height="22" rx="11" fill="#d99b72" fill-opacity="0.15" stroke="#d99b72" stroke-opacity="0.45"/>
+    <text x="102" y="30.5" text-anchor="middle" fill="#f2cfb6" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.3" font-weight="600">02 · OFFLINE VOICE AI</text>
+
+    <!-- Monochrome / Mint Plasma Orb graphic -->
+    <circle cx="364" cy="46" r="24" fill="none" stroke="#8ce3d4" stroke-width="1.2" class="ring"/>
+    <circle cx="364" cy="46" r="18" fill="url(#orbGrad)" class="orb"/>
+    <circle cx="364" cy="46" r="21" fill="none" stroke="#f2cfb6" stroke-opacity="0.4" stroke-width="1"/>
+
+    <!-- Mini status bar -->
+    <rect x="18" y="70" width="386" height="33" rx="8" fill="#0c0d11" fill-opacity="0.9" stroke="#2b2a2f"/>
+    <text x="30" y="90" fill="#c9c2bd" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6">$ vela --onnx --stt=en+tanglish</text>
+    <text x="392" y="90" text-anchor="end" fill="#8ce3d4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6">≤150MB · No PyTorch</text>
+
+    <!-- Body -->
+    <text x="18" y="147" fill="#f5f1ee" font-family="Georgia, 'Times New Roman', serif" font-size="22.5">Vela — Voice Assistant</text>
+    <text x="18" y="169" fill="#a89f9a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8">Offline-first English + Tanglish desktop assistant with</text>
+    <text x="18" y="186" fill="#a89f9a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8">monochrome orb UI &amp; WeSpeaker voiceprint safety gate.</text>
+
+    <rect x="18.0" y="200" width="56.4" height="21" rx="5.5" fill="#191b22" stroke="#2f2c30"/><text x="46.2" y="214" text-anchor="middle" fill="#ded7d2" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Python</text><rect x="80.4" y="200" width="94.8" height="21" rx="5.5" fill="#191b22" stroke="#2f2c30"/><text x="127.8" y="214" text-anchor="middle" fill="#ded7d2" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">ONNX Runtime</text><rect x="181.2" y="200" width="62.8" height="21" rx="5.5" fill="#191b22" stroke="#2f2c30"/><text x="212.6" y="214" text-anchor="middle" fill="#ded7d2" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">PySide6</text><rect x="250.0" y="200" width="114.0" height="21" rx="5.5" fill="#191b22" stroke="#2f2c30"/><text x="307.0" y="214" text-anchor="middle" fill="#ded7d2" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Whisper + Piper</text>
+
+    <!-- CTAs -->
+    <rect x="18" y="236" width="104" height="25" rx="12.5" fill="#8ce3d4"/>
+    <text x="70" y="252.5" text-anchor="middle" fill="#0d0e11" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="700">Releases v0.1 ↗</text>
+    <rect x="130" y="236" width="76" height="25" rx="12.5" fill="none" stroke="#3c3739"/>
+    <text x="168" y="252.5" text-anchor="middle" fill="#f5f1ee" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600">Source ↗</text>
+  </g>
+  <rect x="0.75" y="0.75" width="420.5" height="274.5" rx="14" fill="none" stroke="url(#copperBorder)" stroke-width="1.5"/>
+</svg>

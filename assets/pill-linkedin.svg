@@ -1,6 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 32" width="116" height="32" role="img" aria-label="LinkedIn">
-  <rect x="0.75" y="0.75" width="114.5" height="30.5" rx="7" fill="#141413" stroke="#2c2b27" stroke-width="1.3"/>
-  <rect x="7" y="6.5" width="29.0" height="19" rx="4" fill="#d9cdfc"/>
-  <text x="21.5" y="19.5" text-anchor="middle" fill="#141413" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700">IN</text>
-  <text x="43.0" y="20" fill="#f8f7f4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">LinkedIn ↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 32" width="124" height="32" role="img" aria-label="LinkedIn ↗">
+  <defs>
+    <linearGradient id="pb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3b290" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8b5539" stop-opacity="0.38"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="122.5" height="30.5" rx="8" fill="#121317" stroke="url(#pb)" stroke-width="1.2"/>
+  <rect x="6.5" y="6" width="44" height="20" rx="4.5" fill="#e6cfc3"/>
+  <text x="28.5" y="19.5" text-anchor="middle" fill="#121317" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700">IN</text>
+  <text x="84.0" y="20" text-anchor="middle" fill="#f5f1ee" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.3" font-weight="600">LinkedIn ↗</text>
 </svg>

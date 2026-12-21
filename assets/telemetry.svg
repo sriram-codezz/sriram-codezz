@@ -1,33 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 155" width="480" height="155" role="img" aria-label="GitHub Activity Telemetry">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" width="480" height="160" role="img" aria-label="GitHub Activity Telemetry">
   <defs>
+    
+    <linearGradient id="copperBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d4bc" stop-opacity="0.72"/>
+      <stop offset="35%" stop-color="#c98c65" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#8b5539" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e3b290" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="copperText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f4d7c1"/>
+      <stop offset="50%" stop-color="#d99b72"/>
+      <stop offset="100%" stop-color="#efbda0"/>
+    </linearGradient>
+    <pattern id="tileGrid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M 38 0 L 0 0 0 38" fill="none" stroke="#d9b198" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <pattern id="hexMesh" width="28" height="24.25" patternUnits="userSpaceOnUse">
+      <path d="M14 0 L28 7 L28 17.25 L14 24.25 L0 17.25 L0 7 Z" fill="none" stroke="#8ce3d4" stroke-opacity="0.08" stroke-width="0.9"/>
+    </pattern>
+
     <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#e6a83a" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#e6a83a" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#d99b72" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#d99b72" stop-opacity="0"/>
     </linearGradient>
     <style>
-      @keyframes drawCurve {
-        0% { stroke-dashoffset: 520; }
-        100% { stroke-dashoffset: 0; }
-      }
-      @keyframes nodePulse {
-        0%, 100% { r: 3.5; opacity: 1; }
-        50% { r: 5.5; opacity: 0.6; }
-      }
-      .curve { stroke-dasharray: 520; animation: drawCurve 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      @keyframes nodePulse { 0%, 100% { r: 3.5; opacity: 1; } 50% { r: 5.5; opacity: 0.6; } }
       .node { animation: nodePulse 2.6s ease-in-out infinite; }
     </style>
   </defs>
-  <rect x="0.75" y="0.75" width="478.5" height="153.5" rx="11" fill="#141413" stroke="#2c2b27" stroke-width="1.5"/>
-  <text x="18" y="27" fill="#9b9991" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">GitHub Activity Telemetry</text>
-  <text x="462" y="27" text-anchor="end" fill="#e6a83a" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">2026 Overview</text>
+  <rect x="0.75" y="0.75" width="478.5" height="158.5" rx="12" fill="#121317" stroke="url(#copperBorder)" stroke-width="1.3"/>
+  <text x="18" y="28" fill="#a49b96" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8">GitHub Activity Telemetry</text>
+  <text x="462" y="28" text-anchor="end" fill="#8ce3d4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="600">84 Contributions · 2026</text>
 
-  <line x1="18" y1="110" x2="462" y2="110" stroke="#2c2b27" stroke-width="1"/>
-  <line x1="18" y1="74" x2="462" y2="74" stroke="#2c2b27" stroke-width="1" stroke-dasharray="3 4"/>
-  <path d="M18 106 C 74 100, 110 88, 160 90 C 216 92, 250 62, 300 66 C 350 70, 396 42, 462 49 L 462 110 L 18 110 Z" fill="url(#areaGrad)"/>
-  <path d="M18 106 C 74 100, 110 88, 160 90 C 216 92, 250 62, 300 66 C 350 70, 396 42, 462 49" fill="none" stroke="#e6a83a" stroke-width="2.4" stroke-linecap="round" class="curve"/>
-  <circle cx="300" cy="66" r="3.5" fill="#dff56b" class="node"/>
-  <circle cx="408" cy="45" r="4" fill="#dff56b" class="node"/>
+  <line x1="18" y1="112" x2="462" y2="112" stroke="#282528" stroke-width="1"/>
+  <line x1="18" y1="74" x2="462" y2="74" stroke="#282528" stroke-width="1" stroke-dasharray="3 4"/>
+  <path d="M18 108 C 82 104, 128 96, 180 92 C 232 88, 276 78, 326 62 C 372 48, 412 38, 462 46 L 462 112 L 18 112 Z" fill="url(#areaGrad)"/>
+  <path d="M18 108 C 82 104, 128 96, 180 92 C 232 88, 276 78, 326 62 C 372 48, 412 38, 462 46" fill="none" stroke="#d99b72" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="326" cy="62" r="3.5" fill="#8ce3d4" class="node"/>
+  <circle cx="420" cy="41" r="4" fill="#8ce3d4" class="node"/>
 
-  <text x="18" y="137" fill="#9b9991" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Competitive DSA: <tspan fill="#dff56b" font-weight="600">#1 Code Galatta</tspan></text>
-  <text x="462" y="137" text-anchor="end" fill="#9b9991" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Focus: <tspan fill="#e6a83a" font-weight="600">Ship Daily</tspan></text>
+  <text x="18" y="140" fill="#a49b96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">DSA Rank: <tspan fill="#8ce3d4" font-weight="600">#1 Code Galatta</tspan></text>
+  <text x="462" y="140" text-anchor="end" fill="#a49b96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Shipped: <tspan fill="#f2cfb6" font-weight="600">3 Flagship Builds</tspan></text>
 </svg>
