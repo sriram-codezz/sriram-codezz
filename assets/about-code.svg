@@ -41,8 +41,8 @@
   <!-- Code lines -->
   <text x="22" y="72" class="mono"><tspan fill="#c792ea">const </tspan><tspan fill="#8ce3d4">shree</tspan><tspan fill="#d8d1cc"> = &#123;</tspan></text>
   <text x="40" y="100" class="mono"><tspan fill="#e6cfc3">degree</tspan><tspan fill="#9e9590">: </tspan><tspan fill="#d99b72">"B.Tech AI &amp; Data Science · 2026–2030"</tspan><tspan fill="#9e9590">,</tspan></text>
-  <text x="40" y="128" class="mono"><tspan fill="#e6cfc3">shipped</tspan><tspan fill="#9e9590">: [</tspan><tspan fill="#8ce3d4">"Velora IDE"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#8ce3d4">"Vela Voice AI"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#8ce3d4">"VLC Smooth HDR"</tspan><tspan fill="#9e9590">],</tspan></text>
-  <text x="40" y="156" class="mono"><tspan fill="#e6cfc3">runtime</tspan><tspan fill="#9e9590">: [</tspan><tspan fill="#d99b72">"ONNX (Zero PyTorch)"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#d99b72">"Vulkan C"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#d99b72">"Vercel Sandbox"</tspan><tspan fill="#9e9590">],</tspan></text>
+  <text x="40" y="128" class="mono"><tspan fill="#e6cfc3">shipped</tspan><tspan fill="#9e9590">: [</tspan><tspan fill="#8ce3d4">"Velora"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#8ce3d4">"Vela"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#8ce3d4">"VelFlow"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#8ce3d4">"Portfolio"</tspan><tspan fill="#9e9590">],</tspan></text>
+  <text x="40" y="156" class="mono"><tspan fill="#e6cfc3">runtime</tspan><tspan fill="#9e9590">: [</tspan><tspan fill="#d99b72">"ONNX Runtime"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#d99b72">"Vulkan / WebGL2"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#d99b72">"Sandbox"</tspan><tspan fill="#9e9590">],</tspan></text>
   <text x="40" y="184" class="mono"><tspan fill="#e6cfc3">systems</tspan><tspan fill="#9e9590">: [</tspan><tspan fill="#d99b72">"Ubuntu"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#d99b72">"Linux Mint"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#d99b72">"Fedora KDE"</tspan><tspan fill="#9e9590">],</tspan></text>
   <text x="40" y="212" class="mono"><tspan fill="#e6cfc3">creative</tspan><tspan fill="#9e9590">: [</tspan><tspan fill="#d99b72">"Photography"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#d99b72">"Photoshop"</tspan><tspan fill="#9e9590">, </tspan><tspan fill="#d99b72">"Lightroom"</tspan><tspan fill="#9e9590">],</tspan></text>
   <text x="40" y="240" class="mono"><tspan fill="#e6cfc3">rank</tspan><tspan fill="#9e9590">: </tspan><tspan fill="#8ce3d4">"#1 Overall on Code Galatta"</tspan></text>
@@ -53,5 +53,5 @@
   <rect x="22" y="294" width="536" height="66" rx="10" fill="#d99b72" fill-opacity="0.07" stroke="#d99b72" stroke-opacity="0.22"/>
   <rect x="22" y="294" width="3.5" height="66" rx="1.75" fill="#d99b72"/>
   <text x="38" y="321" fill="#f2ece8" font-size="16.5" font-style="italic" class="serif">“I build the tools I wish existed — from 28-language cloud IDEs</text>
-  <text x="38" y="343" fill="#f2ece8" font-size="16.5" font-style="italic" class="serif">and offline voice AI to 120 fps Vulkan video plugins.”</text>
+  <text x="38" y="343" fill="#f2ece8" font-size="16.5" font-style="italic" class="serif">and offline voice AI to 240 fps optical flow on web &amp; VLC.”</text>
 </svg>

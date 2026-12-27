@@ -31,20 +31,20 @@
 <p align="center">
   <a href="https://github.com/sriram-codezz/vela"><img src="./assets/card-vela.svg" alt="Vela — Offline English + Tanglish Voice Assistant" width="49.1%" /></a>
   &nbsp;
-  <a href="https://github.com/sriram-codezz/vlc-smooth-hdr"><img src="./assets/card-vlc.svg" alt="VLC Smooth HDR — 120 fps Vulkan Plugin" width="49.1%" /></a>
+  <a href="https://github.com/sriram-codezz/VelFlow"><img src="./assets/card-velflow.svg" alt="VelFlow — All-Web & VLC Optical Flow + HDR Suite" width="49.1%" /></a>
 </p>
 
 <details>
 <summary><b>01 · Velora — Cloud IDE &amp; Compiler Architecture</b></summary>
 
-- Runs **28 languages** inside warm `@vercel/sandbox` instances with a real interactive Linux PTY terminal (`scanf`, `input()`, live SSE streaming)
+- Runs **28 languages** inside warm `@vercel/sandbox` instances (hot pool + fast-path runner) with an interactive Linux PTY terminal and unbuffered C/C++ stdio
 - Built-in **Gemini 2.5 Flash** Copilot (`Spot Errors`, `Explain`, `Fix Error`, `Assist`) via Vercel AI Gateway with a zero-key offline diagnostic engine
-- Monaco Editor with IntelliSense & inline ghost-text predictions, live HTML/CSS/JS preview, **10 themes (5 animated cursors)**, and Touch EFX — [Live App ↗](https://velora-ide.vercel.app/) · [Source ↗](https://github.com/sriram-codezz/velora)
+- Monaco Editor with IntelliSense & inline ghost-text predictions, floating AI/Theme panel, streamlined Focus mode, **7 curated themes (4 animated cursors)**, and Touch EFX — [Live App ↗](https://velora-ide.vercel.app/) · [Source ↗](https://github.com/sriram-codezz/velora)
 
 </details>
 
 <details>
-<summary><b>02 · Vela — Offline English + Tanglish Voice Assistant</b></summary>
+<summary><b>02 · Vela — Offline English + Tanglish Voice Assistant (v0.1.1)</b></summary>
 
 - Dual-STT (**Whisper-base.en** + **IndicConformer** Tamil) running in parallel on **pure ONNX Runtime (zero PyTorch)** — ≤150 MB RAM & ≤3% CPU idle on everyday laptops
 - Decoupled background voice service (`vela-service`) + PySide6 **monochrome plasma orb UI** & tray app with **Piper** English TTS
@@ -53,10 +53,17 @@
 </details>
 
 <details>
-<summary><b>03 · VLC Smooth HDR — 120 fps Motion Interpolation &amp; HDR Plugin</b></summary>
+<summary><b>03 · VelFlow — All-Web &amp; VLC Optical Flow + HDR Suite (v2.4.0)</b></summary>
 
-- Native **C + Vulkan** video filter plugin for **VLC 3.0.x** running locally on GPU across Windows, macOS (MoltenVK), and Linux
-- Optical-flow motion interpolation up to **120 fps** (matched to display refresh rate, plus anime mode), **HDR10 & HLG → SDR** tone-mapping, and picture tuning — [Source &amp; Releases ↗](https://github.com/sriram-codezz/vlc-smooth-hdr)
+- **All-Web Browser Extension (WebGL2):** live optical flow (`120/144 Hz` pacing, `1×1` scene-cut pass, 3-slot held-frame bridging), **HDR Glow**, per-site pause/resume toggle, YouTube bar buttons, and `1-Click` userscript install
+- **VLC 3.0.x Native Plugin (C + Vulkan + Lua):** **60–240 fps** GPU motion interpolation with **`VK_NV_optical_flow` / `NvOFFRUC`** backends, **FidelityFX RCAS** adaptive sharpening, HDR10/HLG → SDR tone-mapping, and an in-app **Lua** control panel across Windows, macOS & Linux — [Latest Release ↗](https://github.com/sriram-codezz/VelFlow/releases/latest) · [Source ↗](https://github.com/sriram-codezz/VelFlow)
+
+</details>
+
+<details>
+<summary><b>04 · Interactive Portfolio — React 19, Three.js &amp; GSAP</b></summary>
+
+- Built with **React 19**, **TypeScript**, **Vite 6**, **Tailwind CSS**, **Three.js**, **Framer Motion**, **GSAP**, and **Lenis** smooth scrolling — [Live Site ↗](https://shree-codezz.vercel.app/) · [Source ↗](https://github.com/sriram-codezz/portfolio)
 
 </details>
 
@@ -71,7 +78,7 @@
 <p align="center">
   <img src="./assets/telemetry.svg" alt="GitHub Activity Telemetry" width="56.1%" />
   &nbsp;
-  <a href="https://github.com/sriram-codezz?tab=repositories"><img src="./assets/focus-mix.svg" alt="Build Mix" width="42.1%" /></a>
+  <a href="https://github.com/sriram-codezz?tab=repositories"><img src="./assets/focus-mix.svg" alt="Codebase Mix" width="42.1%" /></a>
 </p>
 
 <p align="center">
@@ -83,5 +90,5 @@
 ---
 
 <p align="center">
-  <sub>First-year B.Tech AI &amp; DS @ V.S.B. Engineering College · Ranked <b>#1 Overall on Code Galatta</b> · <a href="mailto:shree.prof.oz@gmail.com">shree.prof.oz@gmail.com</a></sub>
+  <sub>First-year B.Tech AI &amp; DS @ V.S.B. Engineering College · Ranked <b>#1 Overall on Code Galatta</b> · <a href="https://github.com/sriram-codezz">github.com/sriram-codezz</a> · <a href="mailto:shree.prof.oz@gmail.com">shree.prof.oz@gmail.com</a></sub>
 </p>
