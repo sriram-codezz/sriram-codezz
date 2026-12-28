@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 156" width="860" height="156" role="img" aria-label="About Shree">
+  <defs>
+    <linearGradient id="ab-light-sg" x1="-100%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="45%" stop-color="#ea580c"/>
+      <stop offset="75%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+      <animate attributeName="x1" values="-100%;100%" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;300%" dur="4.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <style>
+      @keyframes ruleBreath { 0%,100% { transform: scaleX(1); opacity: 0.88; } 50% { transform: scaleX(1.18); opacity: 1; } }
+      @keyframes rulePop { 0%,100% { transform: translateX(0px); opacity: 0.7; } 50% { transform: translateX(18px); opacity: 1; } }
+      .rb { transform-box: fill-box; transform-origin: left center; animation: ruleBreath 3.6s ease-in-out infinite; }
+      .rp { animation: rulePop 3.6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <text x="2" y="34" fill="#1f1435" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700">Hi, I’m <tspan fill="url(#ab-light-sg)">Shree</tspan>. I code, customize, and create.</text>
+
+  <text x="2" y="68" fill="#3d2d5c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.2" font-weight="400">I’m an <tspan fill="#1f1435" font-weight="600">AI &amp; Data Science</tspan> engineering student working with <tspan fill="#7c3aed" font-weight="600">C</tspan>, <tspan fill="#ea580c" font-weight="600">Python</tspan>, and <tspan fill="#7c3aed" font-weight="600">web development</tspan>.</text>
+  <text x="2" y="92" fill="#3d2d5c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.2" font-weight="400">From tuning Linux setups and running local AI models to designing clean graphics, I love</text>
+  <text x="2" y="116" fill="#3d2d5c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.2" font-weight="400">turning curiosity into practical tools and sharp visuals.</text>
+
+  <line x1="2" y1="142" x2="128" y2="142" stroke="#ea580c" stroke-width="2.4" stroke-linecap="round" class="rb"/>
+  <line x1="138" y1="142" x2="174" y2="142" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round" class="rp"/>
+</svg>
